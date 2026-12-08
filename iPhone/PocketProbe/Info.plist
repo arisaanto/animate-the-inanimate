@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+<key>CFBundleName</key><string>Pocket Sensor Check</string>
+<key>CFBundleDisplayName</key><string>Pocket Sensor Check</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSRequiresIPhoneOS</key><true/>
+<key>NSMotionUsageDescription</key><string>When you start a test, collect phone and AirPods motion in memory to check whether pocket sensing continues with a locked screen. A diagnostic file is created only if you choose to export.</string>
+<key>NSMicrophoneUsageDescription</key><string>Measure the selected microphone or transcribe a question during a Pocket Sensor Check. The app processes voice audio on your phone.</string>
+<key>UIBackgroundModes</key><array><string>audio</string></array>
+<key>NSSpeechRecognitionUsageDescription</key><string>Transcribe your question on your phone during the spoken-question check.</string>
+<key>UIRequiredDeviceCapabilities</key><array><string>arm64</string></array>
+<key>UISupportedInterfaceOrientations</key><array><string>UIInterfaceOrientationPortrait</string></array>
+<key>UILaunchScreen</key><dict/>
+</dict></plist>

@@ -1,0 +1,21 @@
+{
+  "frontRMS" : [
+    0.069535995390930777,
+    0.069566398551835176
+  ],
+  "leftTurnRMS" : [
+    0.066819578390080292,
+    0.083059838828616506
+  ],
+  "note" : "Offline rendering only; live AirPods tracking and perceptual externalization require the listener.",
+  "ordinaryGain" : 0.62052053064468915,
+  "ordinaryRMS" : [
+    0.11208524966213458,
+    0.11208524977453346
+  ],
+  "rightTurnRMS" : [
+    0.083489950136795735,
+    0.066465065884265248
+  ],
+  "status" : "passed"
+}

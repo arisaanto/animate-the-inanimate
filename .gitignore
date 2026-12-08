@@ -1,0 +1,19 @@
+# Only the app, the tools and the documents below are public.
+# Working notes, the handoff, recorded sessions and photos stay private.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/NOTICE.md
+!/iPhone/
+!/Mac/
+
+# Build output and local files
+.build/
+build/
+DerivedData/
+__pycache__/
+*.pyc
+xcuserdata/
+.DS_Store
+/Mac/Alexander Acoustic Test.app/
